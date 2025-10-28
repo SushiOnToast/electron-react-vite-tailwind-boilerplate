@@ -1,3 +1,5 @@
+# Plsease update MIT License ( Copyright (c) 2025 shojol islam🤭.)
+
 # 📦 Electron.js + React + TailwindCSS + React Router Boilerplate
 
 A modern and minimal starter boilerplate to build **cross-platform desktop apps** using:
